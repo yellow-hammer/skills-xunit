@@ -1,13 +1,24 @@
 # Навыки xUnit (Vanessa-ADD)
 
-Навыки и правила для тестов [Vanessa-ADD](https://github.com/vanessa-opensource/add) (xUnit, xddTestRunner).
+Навык помогает писать тесты xUnit для [Vanessa-ADD](https://github.com/vanessa-opensource/add) во внешних обработках и запускать их через `vrunner`.
 
-| | Cursor | GitHub Copilot | Claude Code |
-| --- | --- | --- | --- |
-| навык | `.cursor/skills/xunit` | `.github/skills/xunit` | `.claude/skills/xunit` |
-| правило | `.cursor/rules/*.mdc` | `.github/instructions/*.instructions.md` | `.claude/rules/*.md` |
+## Установка
 
-Скопируй каталоги `skills/` и `rules/` по таблице выше.
+Запустите команду в корне проекта и выберите агентов.
+
+```sh
+npx skills add yellow-hammer/skills-xunit
+```
+
+Для [Skills CLI](https://github.com/vercel-labs/skills) нужны Git и Node.js 22.20 или новее. Cursor и Codex используют одну папку `.agents/skills/`. При выборе Claude Code утилита по умолчанию создаёт в `.claude/skills/` символические ссылки на оригиналы.
+
+## Что входит в набор
+
+Навыки описывают порядок работы над задачей. [Правила](rules/) задают требования к изменениям в файлах с подходящей маской. Для их применения вызывать навык не требуется. Skills CLI устанавливает только навыки.
+
+| Навык | Для каких задач | Правило |
+| --- | --- | --- |
+| [xunit](skills/xunit/SKILL.md) | Регистрация экспортных процедур в модуле объекта, сборка обработки и проверка отчёта | [Модуль объекта](rules/xunit-tests.mdc) |
 
 ## Лицензия
 
